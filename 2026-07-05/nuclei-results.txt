@@ -1,0 +1,6 @@
+--- Scanning: https://app.fing.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://service.fing.com ---
+flag provided but not defined: -max-time
+
